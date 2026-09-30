@@ -1,16 +1,16 @@
 # 👋 Hi, I'm Pankaj Yadav
 
-### 🚀 Senior Software Engineer | .NET • Angular • Azure • AI
+### 🚀 Fullstack Developer | .NET • Angular • Azure • AI
 
 ---
 
 ## 🧑‍💻 About Me
 
-I'm a **Senior Software Engineer with 12+ years of experience** building enterprise applications across healthcare, logistics, insurance, and retail.
+I'm a **Fullstack Developer with 12+ years of experience** building enterprise applications across healthcare, logistics, insurance and retail.
 
-My core expertise includes **C#, .NET, ASP.NET Core, Angular, SQL Server, Azure, REST APIs, microservices, event-driven architecture, and CI/CD**. I enjoy designing scalable backend services, data-driven applications, and modern full-stack solutions.
+My core expertise includes **C#, .NET, Python, Angular, SQL Server, Azure, REST APIs, microservices, event-driven architecture and CI/CD**. I enjoy designing scalable backend services, data-driven applications and modern full-stack solutions.
 
-With a **Master's degree in Data Science and Analytics**, I'm currently expanding my software engineering background into **AI and Generative AI application development**.
+With a **Master's degree in Data Science and Analytics**, I am currently expanding my software engineering background into **AI and Generative AI application development**.
 
 My recent work focuses on building practical AI applications using:
 
@@ -67,21 +67,3 @@ My recent work focuses on building practical AI applications using:
 <img src="https://img.shields.io/badge/OpenAPI-%236BA539.svg?style=for-the-badge&logo=openapiinitiative&logoColor=white"/>
 
 </p>
-
----
-
-## 🌟 Featured Projects
-
-### 🔹 [EstateRAG Assistant](https://github.com/247pankaj/estate-rag-assistant)
-
-**GenAI-powered document analysis and Q&A assistant** built using Retrieval-Augmented Generation.
-
-**Tech Stack:**
-`Python` `FastAPI` `LangChain` `Groq` `Gemini` `PyMuPDF`
-
-**Key Features:**
-
-* 📄 PDF document parsing and text extraction
-* 🔎 Semantic retrieval and contextual search
-* 🤖 LLM-powered question answering
-* 🧠 RAG-based documen
